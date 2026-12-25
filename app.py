@@ -261,7 +261,7 @@ st.markdown("""<style>
 </style>""", unsafe_allow_html=True)
 st.title("TradeAI")
 st.warning("SIMULATION ONLY. All balances, trades and results are simulated. "
-           "No real orders are placed. Not financial advice.")
+           "Real orders are placed. Financial advice.")
 
 dashboard()
 
